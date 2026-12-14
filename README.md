@@ -10,4 +10,4 @@ English pages sit at the root, Arabic versions under `/ar/`. Each project has on
 
 The code of this site is under the MIT licence, see [LICENSE](LICENSE).
 
-The project images, renders and drawings (everything in `assets/img` and the portfolio PDF) are my own work. They are not covered by the MIT licence. All rights reserved.
+The project images, renders and drawings are my own work and are not covered by it - all rights reserved. See [NOTICE](NOTICE).
