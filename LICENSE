@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope of this licence
-
-This licence covers the code of this website only: the HTML, CSS and any
-scripts.
-
-The project images, renders and drawings in this repository (everything in
-assets/img and the portfolio PDF) are Youssef Hamdy's own work. They are not
-covered by the MIT licence above. All rights reserved.
